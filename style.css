@@ -1,0 +1,53 @@
+.head{
+  display: flex;
+  align-items: center;
+  background:#cfe8e5;
+  padding: 20px;
+  gap: 100px;
+  
+}
+
+.all{
+  display: flex;
+}
+
+.pic1{
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  display:block;
+  margin:20px;
+  margin-left: 300px;
+}
+
+.text{
+  margin: 20px;
+}
+
+.left{
+  background-color: #e1efee;
+  width:25%;
+  padding:20px;
+}
+
+.right{
+  width:70%;
+  padding:20px;
+  background-color: rgb(213, 223, 224);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
