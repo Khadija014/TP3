@@ -36,18 +36,29 @@
   background-color: rgb(213, 223, 224);
 }
 
+:root {
+ background-color: #ffffff;
+ color: #000000;
+}
 
+:root:has(#dark:checked) {
+  background-color: #121212;
+  color: #ffffff;
+}
 
+body {
+  background-color: var(color);
+  color: var(color);
+}
 
+.dark{
+  display: none;
+}
 
-
-
-
-
-
-
-
-
-
-
-
+.button {
+  cursor: pointer;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  display: inline-block;
+  border-radius: 200px;
+}
